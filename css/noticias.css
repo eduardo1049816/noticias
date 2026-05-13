@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #000000;
+    --secondary-color: #ffffff;
+    --text-color: #ffffff;
+}
+header {
+    display: flex;
+    align-items: center;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 20px;
+    background-color: var(--primary-color);
+    text-align: center;
+}
+
+header img {
+    width: 150px;
+    height: auto;
+}
+header h1 {
+    font-size: 8vw;
+    color: var(--text-color);
+}
+
+.noticias {
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.noticia {
+    background-color: var(--secondary-color);
+    border-radius: 10px;
+    padding: 20px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--primary-color);
+}
